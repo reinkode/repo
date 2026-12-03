@@ -1,4 +1,16 @@
 {
+  "meta": {
+    "sales_count": 54,
+    "total_revenue_cents": 65346,
+    "total_revenue_formatted": "$653.46",
+    "total_views": 2144,
+    "total_file_downloads": 67,
+    "date_range": {
+      "from": "2026-10-01",
+      "to": "2026-12-02",
+      "days": 63
+    }
+  },
   "sales": [
     {
       "id": 1,
@@ -16,7 +28,8 @@
       "chart_month": "December 2026",
       "views": 26,
       "file_downloads": 1,
-      "downloaded_file": "Liver_Health_30_Day_Manual.pdf"
+      "downloaded_file": "Liver_Health_30_Day_Manual.pdf",
+      "permalink": "nfxzo"
     },
     {
       "id": 2,
@@ -34,13 +47,14 @@
       "chart_month": "December 2026",
       "views": 43,
       "file_downloads": 1,
-      "downloaded_file": "Liver_Health_30_Day_Manual.pdf"
+      "downloaded_file": "Liver_Health_30_Day_Manual.pdf",
+      "permalink": "nfxzo"
     },
     {
       "id": 3,
       "name": "Daniel Cho",
       "email": "danielc14@outlook.com",
-      "product": "Your Ultimate Liver Health Collection   [Bundle]",
+      "product": "Your Ultimate Liver Health Collection",
       "price_cents": 1599,
       "price_formatted": "$15.99",
       "country": "United Arab Emirates",
@@ -52,13 +66,14 @@
       "chart_month": "December 2026",
       "views": 36,
       "file_downloads": 2,
-      "downloaded_file": "Your_Ultimate_Liver_Health_Collection_Bundle.zip"
+      "downloaded_file": "Your_Ultimate_Liver_Health_Collection_Bundle.zip",
+      "permalink": "nfxzo"
     },
     {
       "id": 4,
       "name": "Sofia Mendoza",
       "email": "sofia.mendoza4@icloud.com",
-      "product": "Your Ultimate Liver Health Collection   [Bundle]",
+      "product": "Your Ultimate Liver Health Collection",
       "price_cents": 1599,
       "price_formatted": "$15.99",
       "country": "Canada",
@@ -70,13 +85,14 @@
       "chart_month": "December 2026",
       "views": 24,
       "file_downloads": 2,
-      "downloaded_file": "Your_Ultimate_Liver_Health_Collection_Bundle.zip"
+      "downloaded_file": "Your_Ultimate_Liver_Health_Collection_Bundle.zip",
+      "permalink": "nfxzo"
     },
     {
       "id": 5,
       "name": "Liam O'Connor",
       "email": "liam.connor@hotmail.com",
-      "product": "Your Ultimate Liver Health Collection   [Bundle]",
+      "product": "Your Ultimate Liver Health Collection",
       "price_cents": 1599,
       "price_formatted": "$15.99",
       "country": "United Arab Emirates",
@@ -88,13 +104,14 @@
       "chart_month": "November 2026",
       "views": 21,
       "file_downloads": 1,
-      "downloaded_file": "Your_Ultimate_Liver_Health_Collection_Bundle.zip"
+      "downloaded_file": "Your_Ultimate_Liver_Health_Collection_Bundle.zip",
+      "permalink": "nfxzo"
     },
     {
       "id": 6,
       "name": "Amara Okafor",
       "email": "amara_okafor@gmail.com",
-      "product": "Your Ultimate Liver Health Collection   [Bundle]",
+      "product": "Your Ultimate Liver Health Collection",
       "price_cents": 1599,
       "price_formatted": "$15.99",
       "country": "Indonesia",
@@ -106,13 +123,14 @@
       "chart_month": "November 2026",
       "views": 24,
       "file_downloads": 2,
-      "downloaded_file": "Your_Ultimate_Liver_Health_Collection_Bundle.zip"
+      "downloaded_file": "Your_Ultimate_Liver_Health_Collection_Bundle.zip",
+      "permalink": "nfxzo"
     },
     {
       "id": 7,
       "name": "Lucas Meyer",
       "email": "lucasm18@yahoo.com",
-      "product": "Your Ultimate Liver Health Collection   [Bundle]",
+      "product": "Your Ultimate Liver Health Collection",
       "price_cents": 1599,
       "price_formatted": "$15.99",
       "country": "Indonesia",
@@ -124,13 +142,14 @@
       "chart_month": "November 2026",
       "views": 14,
       "file_downloads": 1,
-      "downloaded_file": "Your_Ultimate_Liver_Health_Collection_Bundle.zip"
+      "downloaded_file": "Your_Ultimate_Liver_Health_Collection_Bundle.zip",
+      "permalink": "nfxzo"
     },
     {
       "id": 8,
       "name": "Hannah Lindqvist",
       "email": "hannah.lindqvist8@outlook.com",
-      "product": "Your Ultimate Liver Health Collection   [Bundle]",
+      "product": "Your Ultimate Liver Health Collection",
       "price_cents": 1599,
       "price_formatted": "$15.99",
       "country": "United Kingdom",
@@ -142,13 +161,14 @@
       "chart_month": "November 2026",
       "views": 42,
       "file_downloads": 1,
-      "downloaded_file": "Your_Ultimate_Liver_Health_Collection_Bundle.zip"
+      "downloaded_file": "Your_Ultimate_Liver_Health_Collection_Bundle.zip",
+      "permalink": "nfxzo"
     },
     {
       "id": 9,
       "name": "Mateo Silva",
       "email": "mateo.silva@icloud.com",
-      "product": "Your Ultimate Liver Health Collection   [Bundle]",
+      "product": "Your Ultimate Liver Health Collection",
       "price_cents": 1599,
       "price_formatted": "$15.99",
       "country": "United States",
@@ -160,7 +180,8 @@
       "chart_month": "November 2026",
       "views": 46,
       "file_downloads": 1,
-      "downloaded_file": "Your_Ultimate_Liver_Health_Collection_Bundle.zip"
+      "downloaded_file": "Your_Ultimate_Liver_Health_Collection_Bundle.zip",
+      "permalink": "nfxzo"
     },
     {
       "id": 10,
@@ -178,7 +199,8 @@
       "chart_month": "November 2026",
       "views": 4,
       "file_downloads": 1,
-      "downloaded_file": "Liver_Health_30_Day_Manual.pdf"
+      "downloaded_file": "Liver_Health_30_Day_Manual.pdf",
+      "permalink": "nfxzo"
     },
     {
       "id": 11,
@@ -196,13 +218,14 @@
       "chart_month": "November 2026",
       "views": 36,
       "file_downloads": 1,
-      "downloaded_file": "Liver_Health_30_Day_Manual.pdf"
+      "downloaded_file": "Liver_Health_30_Day_Manual.pdf",
+      "permalink": "nfxzo"
     },
     {
       "id": 12,
       "name": "Valeria Morales",
       "email": "valeria.morales12@yahoo.com",
-      "product": "Your Ultimate Liver Health Collection   [Bundle]",
+      "product": "Your Ultimate Liver Health Collection",
       "price_cents": 1599,
       "price_formatted": "$15.99",
       "country": "United States",
@@ -214,13 +237,14 @@
       "chart_month": "November 2026",
       "views": 30,
       "file_downloads": 1,
-      "downloaded_file": "Your_Ultimate_Liver_Health_Collection_Bundle.zip"
+      "downloaded_file": "Your_Ultimate_Liver_Health_Collection_Bundle.zip",
+      "permalink": "nfxzo"
     },
     {
       "id": 13,
       "name": "Ethan Brooks",
       "email": "ethan.brooks@outlook.com",
-      "product": "Your Ultimate Liver Health Collection   [Bundle]",
+      "product": "Your Ultimate Liver Health Collection",
       "price_cents": 1599,
       "price_formatted": "$15.99",
       "country": "Canada",
@@ -232,7 +256,8 @@
       "chart_month": "November 2026",
       "views": 20,
       "file_downloads": 1,
-      "downloaded_file": "Your_Ultimate_Liver_Health_Collection_Bundle.zip"
+      "downloaded_file": "Your_Ultimate_Liver_Health_Collection_Bundle.zip",
+      "permalink": "nfxzo"
     },
     {
       "id": 14,
@@ -250,13 +275,14 @@
       "chart_month": "November 2026",
       "views": 50,
       "file_downloads": 1,
-      "downloaded_file": "Liver_Health_30_Day_Manual.pdf"
+      "downloaded_file": "Liver_Health_30_Day_Manual.pdf",
+      "permalink": "nfxzo"
     },
     {
       "id": 15,
       "name": "Julian Mercer",
       "email": "julianm26@hotmail.com",
-      "product": "Your Ultimate Liver Health Collection   [Bundle]",
+      "product": "Your Ultimate Liver Health Collection",
       "price_cents": 1599,
       "price_formatted": "$15.99",
       "country": "United Kingdom",
@@ -268,13 +294,14 @@
       "chart_month": "November 2026",
       "views": 21,
       "file_downloads": 1,
-      "downloaded_file": "Your_Ultimate_Liver_Health_Collection_Bundle.zip"
+      "downloaded_file": "Your_Ultimate_Liver_Health_Collection_Bundle.zip",
+      "permalink": "nfxzo"
     },
     {
       "id": 16,
       "name": "Aria Patel",
       "email": "aria.patel16@gmail.com",
-      "product": "Your Ultimate Liver Health Collection   [Bundle]",
+      "product": "Your Ultimate Liver Health Collection",
       "price_cents": 1599,
       "price_formatted": "$15.99",
       "country": "United States",
@@ -286,7 +313,8 @@
       "chart_month": "November 2026",
       "views": 40,
       "file_downloads": 1,
-      "downloaded_file": "Your_Ultimate_Liver_Health_Collection_Bundle.zip"
+      "downloaded_file": "Your_Ultimate_Liver_Health_Collection_Bundle.zip",
+      "permalink": "nfxzo"
     },
     {
       "id": 17,
@@ -304,7 +332,8 @@
       "chart_month": "November 2026",
       "views": 32,
       "file_downloads": 1,
-      "downloaded_file": "Liver_Health_30_Day_Manual.pdf"
+      "downloaded_file": "Liver_Health_30_Day_Manual.pdf",
+      "permalink": "nfxzo"
     },
     {
       "id": 18,
@@ -322,7 +351,8 @@
       "chart_month": "November 2026",
       "views": 48,
       "file_downloads": 1,
-      "downloaded_file": "Liver_Health_30_Day_Manual.pdf"
+      "downloaded_file": "Liver_Health_30_Day_Manual.pdf",
+      "permalink": "nfxzo"
     },
     {
       "id": 19,
@@ -340,7 +370,8 @@
       "chart_month": "November 2026",
       "views": 53,
       "file_downloads": 1,
-      "downloaded_file": "Liver_Health_30_Day_Manual.pdf"
+      "downloaded_file": "Liver_Health_30_Day_Manual.pdf",
+      "permalink": "nfxzo"
     },
     {
       "id": 20,
@@ -358,7 +389,8 @@
       "chart_month": "November 2026",
       "views": 22,
       "file_downloads": 1,
-      "downloaded_file": "Liver_Health_30_Day_Manual.pdf"
+      "downloaded_file": "Liver_Health_30_Day_Manual.pdf",
+      "permalink": "nfxzo"
     },
     {
       "id": 21,
@@ -376,13 +408,14 @@
       "chart_month": "November 2026",
       "views": 40,
       "file_downloads": 1,
-      "downloaded_file": "Liver_Health_30_Day_Manual.pdf"
+      "downloaded_file": "Liver_Health_30_Day_Manual.pdf",
+      "permalink": "nfxzo"
     },
     {
       "id": 22,
       "name": "Maya Lin",
       "email": "maya_lin@yahoo.com",
-      "product": "Your Ultimate Liver Health Collection   [Bundle]",
+      "product": "Your Ultimate Liver Health Collection",
       "price_cents": 1599,
       "price_formatted": "$15.99",
       "country": "United States",
@@ -394,13 +427,14 @@
       "chart_month": "November 2026",
       "views": 53,
       "file_downloads": 1,
-      "downloaded_file": "Your_Ultimate_Liver_Health_Collection_Bundle.zip"
+      "downloaded_file": "Your_Ultimate_Liver_Health_Collection_Bundle.zip",
+      "permalink": "nfxzo"
     },
     {
       "id": 23,
       "name": "Caleb Whitaker",
       "email": "calebw34@outlook.com",
-      "product": "Your Ultimate Liver Health Collection   [Bundle]",
+      "product": "Your Ultimate Liver Health Collection",
       "price_cents": 1599,
       "price_formatted": "$15.99",
       "country": "Canada",
@@ -412,13 +446,14 @@
       "chart_month": "November 2026",
       "views": 21,
       "file_downloads": 1,
-      "downloaded_file": "Your_Ultimate_Liver_Health_Collection_Bundle.zip"
+      "downloaded_file": "Your_Ultimate_Liver_Health_Collection_Bundle.zip",
+      "permalink": "nfxzo"
     },
     {
       "id": 24,
       "name": "Isabella Conti",
       "email": "isabella.conti24@icloud.com",
-      "product": "Your Ultimate Liver Health Collection   [Bundle]",
+      "product": "Your Ultimate Liver Health Collection",
       "price_cents": 1599,
       "price_formatted": "$15.99",
       "country": "United Arab Emirates",
@@ -430,13 +465,14 @@
       "chart_month": "November 2026",
       "views": 21,
       "file_downloads": 2,
-      "downloaded_file": "Your_Ultimate_Liver_Health_Collection_Bundle.zip"
+      "downloaded_file": "Your_Ultimate_Liver_Health_Collection_Bundle.zip",
+      "permalink": "nfxzo"
     },
     {
       "id": 25,
       "name": "Adrian Lindholm",
       "email": "adrian.lindholm@hotmail.com",
-      "product": "Your Ultimate Liver Health Collection   [Bundle]",
+      "product": "Your Ultimate Liver Health Collection",
       "price_cents": 1599,
       "price_formatted": "$15.99",
       "country": "Philippines",
@@ -448,7 +484,8 @@
       "chart_month": "November 2026",
       "views": 10,
       "file_downloads": 1,
-      "downloaded_file": "Your_Ultimate_Liver_Health_Collection_Bundle.zip"
+      "downloaded_file": "Your_Ultimate_Liver_Health_Collection_Bundle.zip",
+      "permalink": "nfxzo"
     },
     {
       "id": 26,
@@ -466,13 +503,14 @@
       "chart_month": "November 2026",
       "views": 25,
       "file_downloads": 1,
-      "downloaded_file": "Liver_Health_30_Day_Manual.pdf"
+      "downloaded_file": "Liver_Health_30_Day_Manual.pdf",
+      "permalink": "nfxzo"
     },
     {
       "id": 27,
       "name": "Roman Delgado",
       "email": "romand38@yahoo.com",
-      "product": "Your Ultimate Liver Health Collection   [Bundle]",
+      "product": "Your Ultimate Liver Health Collection",
       "price_cents": 1599,
       "price_formatted": "$15.99",
       "country": "United Kingdom",
@@ -484,7 +522,8 @@
       "chart_month": "November 2026",
       "views": 23,
       "file_downloads": 2,
-      "downloaded_file": "Your_Ultimate_Liver_Health_Collection_Bundle.zip"
+      "downloaded_file": "Your_Ultimate_Liver_Health_Collection_Bundle.zip",
+      "permalink": "nfxzo"
     },
     {
       "id": 28,
@@ -502,13 +541,14 @@
       "chart_month": "November 2026",
       "views": 27,
       "file_downloads": 1,
-      "downloaded_file": "Liver_Health_30_Day_Manual.pdf"
+      "downloaded_file": "Liver_Health_30_Day_Manual.pdf",
+      "permalink": "nfxzo"
     },
     {
       "id": 29,
       "name": "Isaac Kim",
       "email": "isaac.kim@icloud.com",
-      "product": "Your Ultimate Liver Health Collection   [Bundle]",
+      "product": "Your Ultimate Liver Health Collection",
       "price_cents": 1599,
       "price_formatted": "$15.99",
       "country": "United States",
@@ -520,13 +560,14 @@
       "chart_month": "November 2026",
       "views": 25,
       "file_downloads": 2,
-      "downloaded_file": "Your_Ultimate_Liver_Health_Collection_Bundle.zip"
+      "downloaded_file": "Your_Ultimate_Liver_Health_Collection_Bundle.zip",
+      "permalink": "nfxzo"
     },
     {
       "id": 30,
       "name": "Lucia Navarro",
       "email": "lucia_navarro@hotmail.com",
-      "product": "Your Ultimate Liver Health Collection   [Bundle]",
+      "product": "Your Ultimate Liver Health Collection",
       "price_cents": 1599,
       "price_formatted": "$15.99",
       "country": "United States",
@@ -538,13 +579,14 @@
       "chart_month": "October 2026",
       "views": 56,
       "file_downloads": 2,
-      "downloaded_file": "Your_Ultimate_Liver_Health_Collection_Bundle.zip"
+      "downloaded_file": "Your_Ultimate_Liver_Health_Collection_Bundle.zip",
+      "permalink": "nfxzo"
     },
     {
       "id": 31,
       "name": "Victor Sterling",
       "email": "victors42@gmail.com",
-      "product": "Your Ultimate Liver Health Collection   [Bundle]",
+      "product": "Your Ultimate Liver Health Collection",
       "price_cents": 1599,
       "price_formatted": "$15.99",
       "country": "United States",
@@ -556,13 +598,14 @@
       "chart_month": "October 2026",
       "views": 43,
       "file_downloads": 1,
-      "downloaded_file": "Your_Ultimate_Liver_Health_Collection_Bundle.zip"
+      "downloaded_file": "Your_Ultimate_Liver_Health_Collection_Bundle.zip",
+      "permalink": "nfxzo"
     },
     {
       "id": 32,
       "name": "Sienna Walsh",
       "email": "sienna.walsh32@yahoo.com",
-      "product": "Your Ultimate Liver Health Collection   [Bundle]",
+      "product": "Your Ultimate Liver Health Collection",
       "price_cents": 1599,
       "price_formatted": "$15.99",
       "country": "United Arab Emirates",
@@ -574,7 +617,8 @@
       "chart_month": "October 2026",
       "views": 28,
       "file_downloads": 2,
-      "downloaded_file": "Your_Ultimate_Liver_Health_Collection_Bundle.zip"
+      "downloaded_file": "Your_Ultimate_Liver_Health_Collection_Bundle.zip",
+      "permalink": "nfxzo"
     },
     {
       "id": 33,
@@ -592,13 +636,14 @@
       "chart_month": "October 2026",
       "views": 24,
       "file_downloads": 1,
-      "downloaded_file": "Liver_Health_30_Day_Manual.pdf"
+      "downloaded_file": "Liver_Health_30_Day_Manual.pdf",
+      "permalink": "nfxzo"
     },
     {
       "id": 34,
       "name": "Beatriz Almeida",
       "email": "beatriz_almeida@icloud.com",
-      "product": "Your Ultimate Liver Health Collection   [Bundle]",
+      "product": "Your Ultimate Liver Health Collection",
       "price_cents": 1599,
       "price_formatted": "$15.99",
       "country": "Sweden",
@@ -610,13 +655,14 @@
       "chart_month": "October 2026",
       "views": 15,
       "file_downloads": 1,
-      "downloaded_file": "Your_Ultimate_Liver_Health_Collection_Bundle.zip"
+      "downloaded_file": "Your_Ultimate_Liver_Health_Collection_Bundle.zip",
+      "permalink": "nfxzo"
     },
     {
       "id": 35,
       "name": "Declan Byrne",
       "email": "declanb46@hotmail.com",
-      "product": "Your Ultimate Liver Health Collection   [Bundle]",
+      "product": "Your Ultimate Liver Health Collection",
       "price_cents": 1599,
       "price_formatted": "$15.99",
       "country": "Ireland",
@@ -628,13 +674,14 @@
       "chart_month": "October 2026",
       "views": 25,
       "file_downloads": 2,
-      "downloaded_file": "Your_Ultimate_Liver_Health_Collection_Bundle.zip"
+      "downloaded_file": "Your_Ultimate_Liver_Health_Collection_Bundle.zip",
+      "permalink": "nfxzo"
     },
     {
       "id": 36,
       "name": "Mina Park",
       "email": "mina.park36@gmail.com",
-      "product": "Your Ultimate Liver Health Collection   [Bundle]",
+      "product": "Your Ultimate Liver Health Collection",
       "price_cents": 1599,
       "price_formatted": "$15.99",
       "country": "Canada",
@@ -646,7 +693,8 @@
       "chart_month": "October 2026",
       "views": 21,
       "file_downloads": 1,
-      "downloaded_file": "Your_Ultimate_Liver_Health_Collection_Bundle.zip"
+      "downloaded_file": "Your_Ultimate_Liver_Health_Collection_Bundle.zip",
+      "permalink": "nfxzo"
     },
     {
       "id": 37,
@@ -664,7 +712,8 @@
       "chart_month": "October 2026",
       "views": 33,
       "file_downloads": 1,
-      "downloaded_file": "Liver_Health_30_Day_Manual.pdf"
+      "downloaded_file": "Liver_Health_30_Day_Manual.pdf",
+      "permalink": "nfxzo"
     },
     {
       "id": 38,
@@ -682,7 +731,8 @@
       "chart_month": "October 2026",
       "views": 55,
       "file_downloads": 1,
-      "downloaded_file": "Liver_Health_30_Day_Manual.pdf"
+      "downloaded_file": "Liver_Health_30_Day_Manual.pdf",
+      "permalink": "nfxzo"
     },
     {
       "id": 39,
@@ -700,13 +750,14 @@
       "chart_month": "October 2026",
       "views": 25,
       "file_downloads": 1,
-      "downloaded_file": "Liver_Health_30_Day_Manual.pdf"
+      "downloaded_file": "Liver_Health_30_Day_Manual.pdf",
+      "permalink": "nfxzo"
     },
     {
       "id": 40,
       "name": "Paola Castellanos",
       "email": "paola.castellanos40@hotmail.com",
-      "product": "Your Ultimate Liver Health Collection   [Bundle]",
+      "product": "Your Ultimate Liver Health Collection",
       "price_cents": 1599,
       "price_formatted": "$15.99",
       "country": "United States",
@@ -718,13 +769,14 @@
       "chart_month": "October 2026",
       "views": 25,
       "file_downloads": 2,
-      "downloaded_file": "Your_Ultimate_Liver_Health_Collection_Bundle.zip"
+      "downloaded_file": "Your_Ultimate_Liver_Health_Collection_Bundle.zip",
+      "permalink": "nfxzo"
     },
     {
       "id": 41,
       "name": "Evan McAllister",
       "email": "evan.mcallister@gmail.com",
-      "product": "Your Ultimate Liver Health Collection   [Bundle]",
+      "product": "Your Ultimate Liver Health Collection",
       "price_cents": 1599,
       "price_formatted": "$15.99",
       "country": "United Arab Emirates",
@@ -736,13 +788,14 @@
       "chart_month": "October 2026",
       "views": 18,
       "file_downloads": 2,
-      "downloaded_file": "Your_Ultimate_Liver_Health_Collection_Bundle.zip"
+      "downloaded_file": "Your_Ultimate_Liver_Health_Collection_Bundle.zip",
+      "permalink": "nfxzo"
     },
     {
       "id": 42,
       "name": "Amina Diallo",
       "email": "amina_diallo@yahoo.com",
-      "product": "Your Ultimate Liver Health Collection   [Bundle]",
+      "product": "Your Ultimate Liver Health Collection",
       "price_cents": 1599,
       "price_formatted": "$15.99",
       "country": "United States",
@@ -754,13 +807,14 @@
       "chart_month": "October 2026",
       "views": 45,
       "file_downloads": 1,
-      "downloaded_file": "Your_Ultimate_Liver_Health_Collection_Bundle.zip"
+      "downloaded_file": "Your_Ultimate_Liver_Health_Collection_Bundle.zip",
+      "permalink": "nfxzo"
     },
     {
       "id": 43,
       "name": "Santiago Rios",
       "email": "santiagor54@outlook.com",
-      "product": "Your Ultimate Liver Health Collection   [Bundle]",
+      "product": "Your Ultimate Liver Health Collection",
       "price_cents": 1599,
       "price_formatted": "$15.99",
       "country": "United States",
@@ -772,7 +826,8 @@
       "chart_month": "October 2026",
       "views": 46,
       "file_downloads": 1,
-      "downloaded_file": "Your_Ultimate_Liver_Health_Collection_Bundle.zip"
+      "downloaded_file": "Your_Ultimate_Liver_Health_Collection_Bundle.zip",
+      "permalink": "nfxzo"
     },
     {
       "id": 44,
@@ -790,7 +845,8 @@
       "chart_month": "October 2026",
       "views": 31,
       "file_downloads": 1,
-      "downloaded_file": "Liver_Health_30_Day_Manual.pdf"
+      "downloaded_file": "Liver_Health_30_Day_Manual.pdf",
+      "permalink": "nfxzo"
     },
     {
       "id": 45,
@@ -808,13 +864,14 @@
       "chart_month": "October 2026",
       "views": 38,
       "file_downloads": 1,
-      "downloaded_file": "Liver_Health_30_Day_Manual.pdf"
+      "downloaded_file": "Liver_Health_30_Day_Manual.pdf",
+      "permalink": "nfxzo"
     },
     {
       "id": 46,
       "name": "Natalia Szymanska",
       "email": "natalia_szymanska@gmail.com",
-      "product": "Your Ultimate Liver Health Collection   [Bundle]",
+      "product": "Your Ultimate Liver Health Collection",
       "price_cents": 1599,
       "price_formatted": "$15.99",
       "country": "Sweden",
@@ -826,7 +883,8 @@
       "chart_month": "October 2026",
       "views": 12,
       "file_downloads": 2,
-      "downloaded_file": "Your_Ultimate_Liver_Health_Collection_Bundle.zip"
+      "downloaded_file": "Your_Ultimate_Liver_Health_Collection_Bundle.zip",
+      "permalink": "nfxzo"
     },
     {
       "id": 47,
@@ -844,13 +902,14 @@
       "chart_month": "October 2026",
       "views": 20,
       "file_downloads": 1,
-      "downloaded_file": "Liver_Health_30_Day_Manual.pdf"
+      "downloaded_file": "Liver_Health_30_Day_Manual.pdf",
+      "permalink": "nfxzo"
     },
     {
       "id": 48,
       "name": "Ines Ferreira",
       "email": "ines.ferreira48@outlook.com",
-      "product": "Your Ultimate Liver Health Collection   [Bundle]",
+      "product": "Your Ultimate Liver Health Collection",
       "price_cents": 1599,
       "price_formatted": "$15.99",
       "country": "United States",
@@ -862,7 +921,8 @@
       "chart_month": "October 2026",
       "views": 32,
       "file_downloads": 1,
-      "downloaded_file": "Your_Ultimate_Liver_Health_Collection_Bundle.zip"
+      "downloaded_file": "Your_Ultimate_Liver_Health_Collection_Bundle.zip",
+      "permalink": "nfxzo"
     },
     {
       "id": 49,
@@ -880,13 +940,14 @@
       "chart_month": "October 2026",
       "views": 18,
       "file_downloads": 1,
-      "downloaded_file": "Liver_Health_30_Day_Manual.pdf"
+      "downloaded_file": "Liver_Health_30_Day_Manual.pdf",
+      "permalink": "nfxzo"
     },
     {
       "id": 50,
       "name": "Miriam Haddad",
       "email": "miriam_haddad@hotmail.com",
-      "product": "Your Ultimate Liver Health Collection   [Bundle]",
+      "product": "Your Ultimate Liver Health Collection",
       "price_cents": 1599,
       "price_formatted": "$15.99",
       "country": "United States",
@@ -898,13 +959,14 @@
       "chart_month": "October 2026",
       "views": 33,
       "file_downloads": 2,
-      "downloaded_file": "Your_Ultimate_Liver_Health_Collection_Bundle.zip"
+      "downloaded_file": "Your_Ultimate_Liver_Health_Collection_Bundle.zip",
+      "permalink": "nfxzo"
     },
     {
       "id": 51,
       "name": "Rafael Dominguez",
       "email": "rafaeld62@gmail.com",
-      "product": "Your Ultimate Liver Health Collection   [Bundle]",
+      "product": "Your Ultimate Liver Health Collection",
       "price_cents": 1599,
       "price_formatted": "$15.99",
       "country": "United States",
@@ -916,13 +978,14 @@
       "chart_month": "October 2026",
       "views": 50,
       "file_downloads": 1,
-      "downloaded_file": "Your_Ultimate_Liver_Health_Collection_Bundle.zip"
+      "downloaded_file": "Your_Ultimate_Liver_Health_Collection_Bundle.zip",
+      "permalink": "nfxzo"
     },
     {
       "id": 52,
       "name": "Klara Novakova",
       "email": "klara.novakova52@yahoo.com",
-      "product": "Your Ultimate Liver Health Collection   [Bundle]",
+      "product": "Your Ultimate Liver Health Collection",
       "price_cents": 1599,
       "price_formatted": "$15.99",
       "country": "Ireland",
@@ -934,7 +997,8 @@
       "chart_month": "October 2026",
       "views": 17,
       "file_downloads": 1,
-      "downloaded_file": "Your_Ultimate_Liver_Health_Collection_Bundle.zip"
+      "downloaded_file": "Your_Ultimate_Liver_Health_Collection_Bundle.zip",
+      "permalink": "nfxzo"
     },
     {
       "id": 53,
@@ -952,13 +1016,14 @@
       "chart_month": "October 2026",
       "views": 21,
       "file_downloads": 1,
-      "downloaded_file": "Liver_Health_30_Day_Manual.pdf"
+      "downloaded_file": "Liver_Health_30_Day_Manual.pdf",
+      "permalink": "nfxzo"
     },
     {
       "id": 54,
       "name": "Camila Reyes",
       "email": "camila.reyes54@gmail.com",
-      "product": "Your Ultimate Liver Health Collection   [Bundle]",
+      "product": "Your Ultimate Liver Health Collection",
       "price_cents": 1599,
       "price_formatted": "$15.99",
       "country": "United Kingdom",
@@ -970,7 +1035,8 @@
       "chart_month": "October 2026",
       "views": 38,
       "file_downloads": 1,
-      "downloaded_file": "Your_Ultimate_Liver_Health_Collection_Bundle.zip"
+      "downloaded_file": "Your_Ultimate_Liver_Health_Collection_Bundle.zip",
+      "permalink": "nfxzo"
     }
   ],
   "daily_traffic": [
@@ -991,7 +1057,9 @@
           "total_cents": 1599,
           "total_formatted": "$15.99"
         }
-      ]
+      ],
+      "permalink": "nfxzo",
+      "referrer": "Direct, email, IM"
     },
     {
       "date_iso": "2026-10-02",
@@ -1002,7 +1070,9 @@
       "no_purchase_views": 7,
       "total_cents": 0,
       "total_formatted": "$0.00",
-      "by_country": []
+      "by_country": [],
+      "permalink": "nfxzo",
+      "referrer": "Direct, email, IM"
     },
     {
       "date_iso": "2026-10-03",
@@ -1021,7 +1091,9 @@
           "total_cents": 0,
           "total_formatted": "$0.00"
         }
-      ]
+      ],
+      "permalink": "nfxzo",
+      "referrer": "Direct, email, IM"
     },
     {
       "date_iso": "2026-10-04",
@@ -1032,7 +1104,9 @@
       "no_purchase_views": 9,
       "total_cents": 0,
       "total_formatted": "$0.00",
-      "by_country": []
+      "by_country": [],
+      "permalink": "nfxzo",
+      "referrer": "Direct, email, IM"
     },
     {
       "date_iso": "2026-10-05",
@@ -1065,7 +1139,9 @@
           "total_cents": 0,
           "total_formatted": "$0.00"
         }
-      ]
+      ],
+      "permalink": "nfxzo",
+      "referrer": "Direct, email, IM"
     },
     {
       "date_iso": "2026-10-06",
@@ -1084,7 +1160,9 @@
           "total_cents": 1599,
           "total_formatted": "$15.99"
         }
-      ]
+      ],
+      "permalink": "nfxzo",
+      "referrer": "Direct, email, IM"
     },
     {
       "date_iso": "2026-10-07",
@@ -1110,7 +1188,9 @@
           "total_cents": 0,
           "total_formatted": "$0.00"
         }
-      ]
+      ],
+      "permalink": "nfxzo",
+      "referrer": "Direct, email, IM"
     },
     {
       "date_iso": "2026-10-08",
@@ -1136,7 +1216,9 @@
           "total_cents": 0,
           "total_formatted": "$0.00"
         }
-      ]
+      ],
+      "permalink": "nfxzo",
+      "referrer": "Direct, email, IM"
     },
     {
       "date_iso": "2026-10-09",
@@ -1162,7 +1244,9 @@
           "total_cents": 0,
           "total_formatted": "$0.00"
         }
-      ]
+      ],
+      "permalink": "nfxzo",
+      "referrer": "Direct, email, IM"
     },
     {
       "date_iso": "2026-10-10",
@@ -1181,7 +1265,9 @@
           "total_cents": 599,
           "total_formatted": "$5.99"
         }
-      ]
+      ],
+      "permalink": "nfxzo",
+      "referrer": "Direct, email, IM"
     },
     {
       "date_iso": "2026-10-11",
@@ -1200,7 +1286,9 @@
           "total_cents": 1599,
           "total_formatted": "$15.99"
         }
-      ]
+      ],
+      "permalink": "nfxzo",
+      "referrer": "Direct, email, IM"
     },
     {
       "date_iso": "2026-10-12",
@@ -1211,7 +1299,9 @@
       "no_purchase_views": 5,
       "total_cents": 0,
       "total_formatted": "$0.00",
-      "by_country": []
+      "by_country": [],
+      "permalink": "nfxzo",
+      "referrer": "Direct, email, IM"
     },
     {
       "date_iso": "2026-10-13",
@@ -1230,7 +1320,9 @@
           "total_cents": 1198,
           "total_formatted": "$11.98"
         }
-      ]
+      ],
+      "permalink": "nfxzo",
+      "referrer": "Direct, email, IM"
     },
     {
       "date_iso": "2026-10-14",
@@ -1249,7 +1341,9 @@
           "total_cents": 1599,
           "total_formatted": "$15.99"
         }
-      ]
+      ],
+      "permalink": "nfxzo",
+      "referrer": "Direct, email, IM"
     },
     {
       "date_iso": "2026-10-15",
@@ -1268,7 +1362,9 @@
           "total_cents": 1599,
           "total_formatted": "$15.99"
         }
-      ]
+      ],
+      "permalink": "nfxzo",
+      "referrer": "Direct, email, IM"
     },
     {
       "date_iso": "2026-10-16",
@@ -1287,7 +1383,9 @@
           "total_cents": 1599,
           "total_formatted": "$15.99"
         }
-      ]
+      ],
+      "permalink": "nfxzo",
+      "referrer": "Direct, email, IM"
     },
     {
       "date_iso": "2026-10-17",
@@ -1313,7 +1411,9 @@
           "total_cents": 0,
           "total_formatted": "$0.00"
         }
-      ]
+      ],
+      "permalink": "nfxzo",
+      "referrer": "Direct, email, IM"
     },
     {
       "date_iso": "2026-10-18",
@@ -1324,7 +1424,9 @@
       "no_purchase_views": 13,
       "total_cents": 0,
       "total_formatted": "$0.00",
-      "by_country": []
+      "by_country": [],
+      "permalink": "nfxzo",
+      "referrer": "Direct, email, IM"
     },
     {
       "date_iso": "2026-10-19",
@@ -1335,7 +1437,9 @@
       "no_purchase_views": 13,
       "total_cents": 0,
       "total_formatted": "$0.00",
-      "by_country": []
+      "by_country": [],
+      "permalink": "nfxzo",
+      "referrer": "Direct, email, IM"
     },
     {
       "date_iso": "2026-10-20",
@@ -1368,7 +1472,9 @@
           "total_cents": 0,
           "total_formatted": "$0.00"
         }
-      ]
+      ],
+      "permalink": "nfxzo",
+      "referrer": "Direct, email, IM"
     },
     {
       "date_iso": "2026-10-21",
@@ -1394,7 +1500,9 @@
           "total_cents": 599,
           "total_formatted": "$5.99"
         }
-      ]
+      ],
+      "permalink": "nfxzo",
+      "referrer": "Direct, email, IM"
     },
     {
       "date_iso": "2026-10-22",
@@ -1405,7 +1513,9 @@
       "no_purchase_views": 13,
       "total_cents": 0,
       "total_formatted": "$0.00",
-      "by_country": []
+      "by_country": [],
+      "permalink": "nfxzo",
+      "referrer": "Direct, email, IM"
     },
     {
       "date_iso": "2026-10-23",
@@ -1424,7 +1534,9 @@
           "total_cents": 1599,
           "total_formatted": "$15.99"
         }
-      ]
+      ],
+      "permalink": "nfxzo",
+      "referrer": "Direct, email, IM"
     },
     {
       "date_iso": "2026-10-24",
@@ -1435,7 +1547,9 @@
       "no_purchase_views": 11,
       "total_cents": 0,
       "total_formatted": "$0.00",
-      "by_country": []
+      "by_country": [],
+      "permalink": "nfxzo",
+      "referrer": "Direct, email, IM"
     },
     {
       "date_iso": "2026-10-25",
@@ -1454,7 +1568,9 @@
           "total_cents": 1599,
           "total_formatted": "$15.99"
         }
-      ]
+      ],
+      "permalink": "nfxzo",
+      "referrer": "Direct, email, IM"
     },
     {
       "date_iso": "2026-10-26",
@@ -1473,7 +1589,9 @@
           "total_cents": 599,
           "total_formatted": "$5.99"
         }
-      ]
+      ],
+      "permalink": "nfxzo",
+      "referrer": "Direct, email, IM"
     },
     {
       "date_iso": "2026-10-27",
@@ -1484,7 +1602,9 @@
       "no_purchase_views": 13,
       "total_cents": 0,
       "total_formatted": "$0.00",
-      "by_country": []
+      "by_country": [],
+      "permalink": "nfxzo",
+      "referrer": "Direct, email, IM"
     },
     {
       "date_iso": "2026-10-28",
@@ -1495,7 +1615,9 @@
       "no_purchase_views": 7,
       "total_cents": 0,
       "total_formatted": "$0.00",
-      "by_country": []
+      "by_country": [],
+      "permalink": "nfxzo",
+      "referrer": "Direct, email, IM"
     },
     {
       "date_iso": "2026-10-29",
@@ -1514,7 +1636,9 @@
           "total_cents": 1599,
           "total_formatted": "$15.99"
         }
-      ]
+      ],
+      "permalink": "nfxzo",
+      "referrer": "Direct, email, IM"
     },
     {
       "date_iso": "2026-10-30",
@@ -1533,7 +1657,9 @@
           "total_cents": 3198,
           "total_formatted": "$31.98"
         }
-      ]
+      ],
+      "permalink": "nfxzo",
+      "referrer": "Direct, email, IM"
     },
     {
       "date_iso": "2026-10-31",
@@ -1544,7 +1670,9 @@
       "no_purchase_views": 10,
       "total_cents": 0,
       "total_formatted": "$0.00",
-      "by_country": []
+      "by_country": [],
+      "permalink": "nfxzo",
+      "referrer": "Direct, email, IM"
     },
     {
       "date_iso": "2026-11-01",
@@ -1563,7 +1691,9 @@
           "total_cents": 1599,
           "total_formatted": "$15.99"
         }
-      ]
+      ],
+      "permalink": "nfxzo",
+      "referrer": "Direct, email, IM"
     },
     {
       "date_iso": "2026-11-02",
@@ -1589,7 +1719,9 @@
           "total_cents": 599,
           "total_formatted": "$5.99"
         }
-      ]
+      ],
+      "permalink": "nfxzo",
+      "referrer": "Direct, email, IM"
     },
     {
       "date_iso": "2026-11-03",
@@ -1600,7 +1732,9 @@
       "no_purchase_views": 11,
       "total_cents": 0,
       "total_formatted": "$0.00",
-      "by_country": []
+      "by_country": [],
+      "permalink": "nfxzo",
+      "referrer": "Direct, email, IM"
     },
     {
       "date_iso": "2026-11-04",
@@ -1626,7 +1760,9 @@
           "total_cents": 0,
           "total_formatted": "$0.00"
         }
-      ]
+      ],
+      "permalink": "nfxzo",
+      "referrer": "Direct, email, IM"
     },
     {
       "date_iso": "2026-11-05",
@@ -1637,7 +1773,9 @@
       "no_purchase_views": 5,
       "total_cents": 0,
       "total_formatted": "$0.00",
-      "by_country": []
+      "by_country": [],
+      "permalink": "nfxzo",
+      "referrer": "Direct, email, IM"
     },
     {
       "date_iso": "2026-11-06",
@@ -1648,7 +1786,9 @@
       "no_purchase_views": 9,
       "total_cents": 0,
       "total_formatted": "$0.00",
-      "by_country": []
+      "by_country": [],
+      "permalink": "nfxzo",
+      "referrer": "Direct, email, IM"
     },
     {
       "date_iso": "2026-11-07",
@@ -1674,7 +1814,9 @@
           "total_cents": 0,
           "total_formatted": "$0.00"
         }
-      ]
+      ],
+      "permalink": "nfxzo",
+      "referrer": "Direct, email, IM"
     },
     {
       "date_iso": "2026-11-08",
@@ -1685,7 +1827,9 @@
       "no_purchase_views": 14,
       "total_cents": 0,
       "total_formatted": "$0.00",
-      "by_country": []
+      "by_country": [],
+      "permalink": "nfxzo",
+      "referrer": "Direct, email, IM"
     },
     {
       "date_iso": "2026-11-09",
@@ -1696,7 +1840,9 @@
       "no_purchase_views": 11,
       "total_cents": 0,
       "total_formatted": "$0.00",
-      "by_country": []
+      "by_country": [],
+      "permalink": "nfxzo",
+      "referrer": "Direct, email, IM"
     },
     {
       "date_iso": "2026-11-10",
@@ -1722,7 +1868,9 @@
           "total_cents": 1599,
           "total_formatted": "$15.99"
         }
-      ]
+      ],
+      "permalink": "nfxzo",
+      "referrer": "Direct, email, IM"
     },
     {
       "date_iso": "2026-11-11",
@@ -1755,7 +1903,9 @@
           "total_cents": 0,
           "total_formatted": "$0.00"
         }
-      ]
+      ],
+      "permalink": "nfxzo",
+      "referrer": "Direct, email, IM"
     },
     {
       "date_iso": "2026-11-12",
@@ -1774,7 +1924,9 @@
           "total_cents": 599,
           "total_formatted": "$5.99"
         }
-      ]
+      ],
+      "permalink": "nfxzo",
+      "referrer": "Direct, email, IM"
     },
     {
       "date_iso": "2026-11-13",
@@ -1800,7 +1952,9 @@
           "total_cents": 0,
           "total_formatted": "$0.00"
         }
-      ]
+      ],
+      "permalink": "nfxzo",
+      "referrer": "Direct, email, IM"
     },
     {
       "date_iso": "2026-11-14",
@@ -1819,7 +1973,9 @@
           "total_cents": 599,
           "total_formatted": "$5.99"
         }
-      ]
+      ],
+      "permalink": "nfxzo",
+      "referrer": "Direct, email, IM"
     },
     {
       "date_iso": "2026-11-15",
@@ -1838,7 +1994,9 @@
           "total_cents": 1599,
           "total_formatted": "$15.99"
         }
-      ]
+      ],
+      "permalink": "nfxzo",
+      "referrer": "Direct, email, IM"
     },
     {
       "date_iso": "2026-11-16",
@@ -1864,7 +2022,9 @@
           "total_cents": 1599,
           "total_formatted": "$15.99"
         }
-      ]
+      ],
+      "permalink": "nfxzo",
+      "referrer": "Direct, email, IM"
     },
     {
       "date_iso": "2026-11-17",
@@ -1883,7 +2043,9 @@
           "total_cents": 1599,
           "total_formatted": "$15.99"
         }
-      ]
+      ],
+      "permalink": "nfxzo",
+      "referrer": "Direct, email, IM"
     },
     {
       "date_iso": "2026-11-18",
@@ -1902,7 +2064,9 @@
           "total_cents": 2198,
           "total_formatted": "$21.98"
         }
-      ]
+      ],
+      "permalink": "nfxzo",
+      "referrer": "Direct, email, IM"
     },
     {
       "date_iso": "2026-11-19",
@@ -1921,7 +2085,9 @@
           "total_cents": 0,
           "total_formatted": "$0.00"
         }
-      ]
+      ],
+      "permalink": "nfxzo",
+      "referrer": "Direct, email, IM"
     },
     {
       "date_iso": "2026-11-20",
@@ -1940,7 +2106,9 @@
           "total_cents": 599,
           "total_formatted": "$5.99"
         }
-      ]
+      ],
+      "permalink": "nfxzo",
+      "referrer": "Direct, email, IM"
     },
     {
       "date_iso": "2026-11-21",
@@ -1959,7 +2127,9 @@
           "total_cents": 1599,
           "total_formatted": "$15.99"
         }
-      ]
+      ],
+      "permalink": "nfxzo",
+      "referrer": "Direct, email, IM"
     },
     {
       "date_iso": "2026-11-22",
@@ -1970,7 +2140,9 @@
       "no_purchase_views": 11,
       "total_cents": 0,
       "total_formatted": "$0.00",
-      "by_country": []
+      "by_country": [],
+      "permalink": "nfxzo",
+      "referrer": "Direct, email, IM"
     },
     {
       "date_iso": "2026-11-23",
@@ -1981,7 +2153,9 @@
       "no_purchase_views": 9,
       "total_cents": 0,
       "total_formatted": "$0.00",
-      "by_country": []
+      "by_country": [],
+      "permalink": "nfxzo",
+      "referrer": "Direct, email, IM"
     },
     {
       "date_iso": "2026-11-24",
@@ -1992,7 +2166,9 @@
       "no_purchase_views": 12,
       "total_cents": 0,
       "total_formatted": "$0.00",
-      "by_country": []
+      "by_country": [],
+      "permalink": "nfxzo",
+      "referrer": "Direct, email, IM"
     },
     {
       "date_iso": "2026-11-25",
@@ -2011,7 +2187,9 @@
           "total_cents": 1599,
           "total_formatted": "$15.99"
         }
-      ]
+      ],
+      "permalink": "nfxzo",
+      "referrer": "Direct, email, IM"
     },
     {
       "date_iso": "2026-11-26",
@@ -2044,7 +2222,9 @@
           "total_cents": 0,
           "total_formatted": "$0.00"
         }
-      ]
+      ],
+      "permalink": "nfxzo",
+      "referrer": "Direct, email, IM"
     },
     {
       "date_iso": "2026-11-27",
@@ -2055,7 +2235,9 @@
       "no_purchase_views": 5,
       "total_cents": 0,
       "total_formatted": "$0.00",
-      "by_country": []
+      "by_country": [],
+      "permalink": "nfxzo",
+      "referrer": "Direct, email, IM"
     },
     {
       "date_iso": "2026-11-28",
@@ -2066,7 +2248,9 @@
       "no_purchase_views": 6,
       "total_cents": 0,
       "total_formatted": "$0.00",
-      "by_country": []
+      "by_country": [],
+      "permalink": "nfxzo",
+      "referrer": "Direct, email, IM"
     },
     {
       "date_iso": "2026-11-29",
@@ -2077,7 +2261,9 @@
       "no_purchase_views": 14,
       "total_cents": 0,
       "total_formatted": "$0.00",
-      "by_country": []
+      "by_country": [],
+      "permalink": "nfxzo",
+      "referrer": "Direct, email, IM"
     },
     {
       "date_iso": "2026-11-30",
@@ -2088,7 +2274,9 @@
       "no_purchase_views": 8,
       "total_cents": 0,
       "total_formatted": "$0.00",
-      "by_country": []
+      "by_country": [],
+      "permalink": "nfxzo",
+      "referrer": "Direct, email, IM"
     },
     {
       "date_iso": "2026-12-01",
@@ -2114,7 +2302,9 @@
           "total_cents": 1599,
           "total_formatted": "$15.99"
         }
-      ]
+      ],
+      "permalink": "nfxzo",
+      "referrer": "Direct, email, IM"
     },
     {
       "date_iso": "2026-12-02",
@@ -2147,7 +2337,9 @@
           "total_cents": 0,
           "total_formatted": "$0.00"
         }
-      ]
+      ],
+      "permalink": "nfxzo",
+      "referrer": "Direct, email, IM"
     }
   ]
 }
