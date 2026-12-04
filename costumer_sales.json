@@ -3487,5 +3487,42 @@
    "permalink ": "nfxzo ",
    "referrer ": "Direct, email, IM "
   }
+  {
+      "date_iso": "2026-12-02",
+      "chart_date": "December 2nd",
+      "chart_month": "December 2026",
+      "sales": 2,
+      "views": 78,
+      "no_purchase_views": 76,
+      "total_cents": 1198,
+      "total_formatted": "$11.98",
+      "by_country": [
+        {
+          "country": "Ireland",
+          "sales": 1,
+          "views": 26,
+          "total_cents": 599,
+          "total_formatted": "$5.99"
+        },
+        {
+          "country": "United States",
+          "sales": 1,
+          "views": 43,
+          "total_cents": 599,
+          "total_formatted": "$5.99"
+        },
+        {
+          "country": "Nigeria",
+          "sales": 0,
+          "views": 4,
+          "total_cents": 0,
+          "total_formatted": "$0.00"
+        }
+      ],
+      "permalink": "nfxzo",
+      "referrer": "Direct, email, IM"
+    }
+  ]
+}
  ]
 }
