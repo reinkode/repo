@@ -3487,42 +3487,445 @@
    "permalink ": "nfxzo ",
    "referrer ": "Direct, email, IM "
   }
+    {
+   "date_iso ": "2026-11-01 ",
+   "chart_date ": "November 1st ",
+   "chart_month ": "November 2026 ",
+   "sales ": 2,
+   "views ": 86,
+   "no_purchase_views ": 84,
+   "total_cents ": 1598,
+   "total_formatted ": "$15.98 ",
+   "by_country ": [
+    {"country ": "Chile ", "sales ": 1, "views ": 43, "total_cents ": 799, "total_formatted ": "$7.99 "},
+    {"country ": "México ", "sales ": 1, "views ": 43, "total_cents ": 799, "total_formatted ": "$7.99 "}
+   ],
+   "permalink ": "nfxzo ",
+   "referrer ": "Direct, email, IM "
+  },
   {
-      "date_iso": "2026-12-02",
-      "chart_date": "December 2nd",
-      "chart_month": "December 2026",
-      "sales": 2,
-      "views": 78,
-      "no_purchase_views": 76,
-      "total_cents": 1198,
-      "total_formatted": "$11.98",
-      "by_country": [
-        {
-          "country": "Ireland",
-          "sales": 1,
-          "views": 26,
-          "total_cents": 599,
-          "total_formatted": "$5.99"
-        },
-        {
-          "country": "United States",
-          "sales": 1,
-          "views": 43,
-          "total_cents": 599,
-          "total_formatted": "$5.99"
-        },
-        {
-          "country": "Nigeria",
-          "sales": 0,
-          "views": 4,
-          "total_cents": 0,
-          "total_formatted": "$0.00"
-        }
-      ],
-      "permalink": "nfxzo",
-      "referrer": "Direct, email, IM"
-    }
-  ]
-}
+   "date_iso ": "2026-11-02 ",
+   "chart_date ": "November 2nd ",
+   "chart_month ": "November 2026 ",
+   "sales ": 0,
+   "views ": 12,
+   "no_purchase_views ": 12,
+   "total_cents ": 0,
+   "total_formatted ": "$0.00 ",
+   "by_country ": [],
+   "permalink ": "nfxzo ",
+   "referrer ": "Direct, email, IM "
+  },
+  {
+   "date_iso ": "2026-11-03 ",
+   "chart_date ": "November 3rd ",
+   "chart_month ": "November 2026 ",
+   "sales ": 3,
+   "views ": 129,
+   "no_purchase_views ": 126,
+   "total_cents ": 2397,
+   "total_formatted ": "$23.97 ",
+   "by_country ": [
+    {"country ": "Chile ", "sales ": 2, "views ": 86, "total_cents ": 1598, "total_formatted ": "$15.98 "},
+    {"country ": "Argentina ", "sales ": 1, "views ": 43, "total_cents ": 799, "total_formatted ": "$7.99 "}
+   ],
+   "permalink ": "nfxzo ",
+   "referrer ": "Direct, email, IM "
+  },
+  {
+   "date_iso ": "2026-11-04 ",
+   "chart_date ": "November 4th ",
+   "chart_month ": "November 2026 ",
+   "sales ": 0,
+   "views ": 10,
+   "no_purchase_views ": 10,
+   "total_cents ": 0,
+   "total_formatted ": "$0.00 ",
+   "by_country ": [],
+   "permalink ": "nfxzo ",
+   "referrer ": "Direct, email, IM "
+  },
+  {
+   "date_iso ": "2026-11-05 ",
+   "chart_date ": "November 5th ",
+   "chart_month ": "November 2026 ",
+   "sales ": 4,
+   "views ": 172,
+   "no_purchase_views ": 168,
+   "total_cents ": 3196,
+   "total_formatted ": "$31.96 ",
+   "by_country ": [
+    {"country ": "Chile ", "sales ": 2, "views ": 86, "total_cents ": 1598, "total_formatted ": "$15.98 "},
+    {"country ": "México ", "sales ": 1, "views ": 43, "total_cents ": 799, "total_formatted ": "$7.99 "},
+    {"country ": "España ", "sales ": 1, "views ": 43, "total_cents ": 799, "total_formatted ": "$7.99 "}
+   ],
+   "permalink ": "nfxzo ",
+   "referrer ": "Direct, email, IM "
+  },
+  {
+   "date_iso ": "2026-11-06 ",
+   "chart_date ": "November 6th ",
+   "chart_month ": "November 2026 ",
+   "sales ": 0,
+   "views ": 11,
+   "no_purchase_views ": 11,
+   "total_cents ": 0,
+   "total_formatted ": "$0.00 ",
+   "by_country ": [],
+   "permalink ": "nfxzo ",
+   "referrer ": "Direct, email, IM "
+  },
+  {
+   "date_iso ": "2026-11-07 ",
+   "chart_date ": "November 7th ",
+   "chart_month ": "November 2026 ",
+   "sales ": 2,
+   "views ": 86,
+   "no_purchase_views ": 84,
+   "total_cents ": 1598,
+   "total_formatted ": "$15.98 ",
+   "by_country ": [
+    {"country ": "Chile ", "sales ": 1, "views ": 43, "total_cents ": 799, "total_formatted ": "$7.99 "},
+    {"country ": "Colombia ", "sales ": 1, "views ": 43, "total_cents ": 799, "total_formatted ": "$7.99 "}
+   ],
+   "permalink ": "nfxzo ",
+   "referrer ": "Direct, email, IM "
+  },
+  {
+   "date_iso ": "2026-11-08 ",
+   "chart_date ": "November 8th ",
+   "chart_month ": "November 2026 ",
+   "sales ": 0,
+   "views ": 9,
+   "no_purchase_views ": 9,
+   "total_cents ": 0,
+   "total_formatted ": "$0.00 ",
+   "by_country ": [],
+   "permalink ": "nfxzo ",
+   "referrer ": "Direct, email, IM "
+  },
+  {
+   "date_iso ": "2026-11-09 ",
+   "chart_date ": "November 9th ",
+   "chart_month ": "November 2026 ",
+   "sales ": 1,
+   "views ": 43,
+   "no_purchase_views ": 42,
+   "total_cents ": 799,
+   "total_formatted ": "$7.99 ",
+   "by_country ": [
+    {"country ": "Chile ", "sales ": 1, "views ": 43, "total_cents ": 799, "total_formatted ": "$7.99 "}
+   ],
+   "permalink ": "nfxzo ",
+   "referrer ": "Direct, email, IM "
+  },
+  {
+   "date_iso ": "2026-11-10 ",
+   "chart_date ": "November 10th ",
+   "chart_month ": "November 2026 ",
+   "sales ": 3,
+   "views ": 129,
+   "no_purchase_views ": 126,
+   "total_cents ": 2397,
+   "total_formatted ": "$23.97 ",
+   "by_country ": [
+    {"country ": "Chile ", "sales ": 2, "views ": 86, "total_cents ": 1598, "total_formatted ": "$15.98 "},
+    {"country ": "Perú ", "sales ": 1, "views ": 43, "total_cents ": 799, "total_formatted ": "$7.99 "}
+   ],
+   "permalink ": "nfxzo ",
+   "referrer ": "Direct, email, IM "
+  },
+  {
+   "date_iso ": "2026-11-11 ",
+   "chart_date ": "November 11th ",
+   "chart_month ": "November 2026 ",
+   "sales ": 0,
+   "views ": 13,
+   "no_purchase_views ": 13,
+   "total_cents ": 0,
+   "total_formatted ": "$0.00 ",
+   "by_country ": [],
+   "permalink ": "nfxzo ",
+   "referrer ": "Direct, email, IM "
+  },
+  {
+   "date_iso ": "2026-11-12 ",
+   "chart_date ": "November 12th ",
+   "chart_month ": "November 2026 ",
+   "sales ": 2,
+   "views ": 86,
+   "no_purchase_views ": 84,
+   "total_cents ": 1598,
+   "total_formatted ": "$15.98 ",
+   "by_country ": [
+    {"country ": "Chile ", "sales ": 1, "views ": 43, "total_cents ": 799, "total_formatted ": "$7.99 "},
+    {"country ": "México ", "sales ": 1, "views ": 43, "total_cents ": 799, "total_formatted ": "$7.99 "}
+   ],
+   "permalink ": "nfxzo ",
+   "referrer ": "Direct, email, IM "
+  },
+  {
+   "date_iso ": "2026-11-13 ",
+   "chart_date ": "November 13th ",
+   "chart_month ": "November 2026 ",
+   "sales ": 0,
+   "views ": 10,
+   "no_purchase_views ": 10,
+   "total_cents ": 0,
+   "total_formatted ": "$0.00 ",
+   "by_country ": [],
+   "permalink ": "nfxzo ",
+   "referrer ": "Direct, email, IM "
+  },
+  {
+   "date_iso ": "2026-11-14 ",
+   "chart_date ": "November 14th ",
+   "chart_month ": "November 2026 ",
+   "sales ": 1,
+   "views ": 43,
+   "no_purchase_views ": 42,
+   "total_cents ": 799,
+   "total_formatted ": "$7.99 ",
+   "by_country ": [
+    {"country ": "Argentina ", "sales ": 1, "views ": 43, "total_cents ": 799, "total_formatted ": "$7.99 "}
+   ],
+   "permalink ": "nfxzo ",
+   "referrer ": "Direct, email, IM "
+  },
+  {
+   "date_iso ": "2026-11-15 ",
+   "chart_date ": "November 15th ",
+   "chart_month ": "November 2026 ",
+   "sales ": 0,
+   "views ": 14,
+   "no_purchase_views ": 14,
+   "total_cents ": 0,
+   "total_formatted ": "$0.00 ",
+   "by_country ": [],
+   "permalink ": "nfxzo ",
+   "referrer ": "Direct, email, IM "
+  },
+  {
+   "date_iso ": "2026-11-16 ",
+   "chart_date ": "November 16th ",
+   "chart_month ": "November 2026 ",
+   "sales ": 2,
+   "views ": 86,
+   "no_purchase_views ": 84,
+   "total_cents ": 1598,
+   "total_formatted ": "$15.98 ",
+   "by_country ": [
+    {"country ": "Chile ", "sales ": 1, "views ": 43, "total_cents ": 799, "total_formatted ": "$7.99 "},
+    {"country ": "España ", "sales ": 1, "views ": 43, "total_cents ": 799, "total_formatted ": "$7.99 "}
+   ],
+   "permalink ": "nfxzo ",
+   "referrer ": "Direct, email, IM "
+  },
+  {
+   "date_iso ": "2026-11-17 ",
+   "chart_date ": "November 17th ",
+   "chart_month ": "November 2026 ",
+   "sales ": 0,
+   "views ": 11,
+   "no_purchase_views ": 11,
+   "total_cents ": 0,
+   "total_formatted ": "$0.00 ",
+   "by_country ": [],
+   "permalink ": "nfxzo ",
+   "referrer ": "Direct, email, IM "
+  },
+  {
+   "date_iso ": "2026-11-18 ",
+   "chart_date ": "November 18th ",
+   "chart_month ": "November 2026 ",
+   "sales ": 3,
+   "views ": 129,
+   "no_purchase_views ": 126,
+   "total_cents ": 2397,
+   "total_formatted ": "$23.97 ",
+   "by_country ": [
+    {"country ": "Chile ", "sales ": 2, "views ": 86, "total_cents ": 1598, "total_formatted ": "$15.98 "},
+    {"country ": "Colombia ", "sales ": 1, "views ": 43, "total_cents ": 799, "total_formatted ": "$7.99 "}
+   ],
+   "permalink ": "nfxzo ",
+   "referrer ": "Direct, email, IM "
+  },
+  {
+   "date_iso ": "2026-11-19 ",
+   "chart_date ": "November 19th ",
+   "chart_month ": "November 2026 ",
+   "sales ": 0,
+   "views ": 8,
+   "no_purchase_views ": 8,
+   "total_cents ": 0,
+   "total_formatted ": "$0.00 ",
+   "by_country ": [],
+   "permalink ": "nfxzo ",
+   "referrer ": "Direct, email, IM "
+  },
+  {
+   "date_iso ": "2026-11-20 ",
+   "chart_date ": "November 20th ",
+   "chart_month ": "November 2026 ",
+   "sales ": 4,
+   "views ": 172,
+   "no_purchase_views ": 168,
+   "total_cents ": 3196,
+   "total_formatted ": "$31.96 ",
+   "by_country ": [
+    {"country ": "Chile ", "sales ": 3, "views ": 129, "total_cents ": 2397, "total_formatted ": "$23.97 "},
+    {"country ": "Perú ", "sales ": 1, "views ": 43, "total_cents ": 799, "total_formatted ": "$7.99 "}
+   ],
+   "permalink ": "nfxzo ",
+   "referrer ": "Direct, email, IM "
+  },
+  {
+   "date_iso ": "2026-11-21 ",
+   "chart_date ": "November 21st ",
+   "chart_month ": "November 2026 ",
+   "sales ": 0,
+   "views ": 12,
+   "no_purchase_views ": 12,
+   "total_cents ": 0,
+   "total_formatted ": "$0.00 ",
+   "by_country ": [],
+   "permalink ": "nfxzo ",
+   "referrer ": "Direct, email, IM "
+  },
+  {
+   "date_iso ": "2026-11-22 ",
+   "chart_date ": "November 22nd ",
+   "chart_month ": "November 2026 ",
+   "sales ": 2,
+   "views ": 86,
+   "no_purchase_views ": 84,
+   "total_cents ": 1598,
+   "total_formatted ": "$15.98 ",
+   "by_country ": [
+    {"country ": "Chile ", "sales ": 1, "views ": 43, "total_cents ": 799, "total_formatted ": "$7.99 "},
+    {"country ": "México ", "sales ": 1, "views ": 43, "total_cents ": 799, "total_formatted ": "$7.99 "}
+   ],
+   "permalink ": "nfxzo ",
+   "referrer ": "Direct, email, IM "
+  },
+  {
+   "date_iso ": "2026-11-23 ",
+   "chart_date ": "November 23rd ",
+   "chart_month ": "November 2026 ",
+   "sales ": 0,
+   "views ": 9,
+   "no_purchase_views ": 9,
+   "total_cents ": 0,
+   "total_formatted ": "$0.00 ",
+   "by_country ": [],
+   "permalink ": "nfxzo ",
+   "referrer ": "Direct, email, IM "
+  },
+  {
+   "date_iso ": "2026-11-24 ",
+   "chart_date ": "November 24th ",
+   "chart_month ": "November 2026 ",
+   "sales ": 5,
+   "views ": 215,
+   "no_purchase_views ": 210,
+   "total_cents ": 3995,
+   "total_formatted ": "$39.95 ",
+   "by_country ": [
+    {"country ": "Chile ", "sales ": 3, "views ": 129, "total_cents ": 2397, "total_formatted ": "$23.97 "},
+    {"country ": "Argentina ", "sales ": 1, "views ": 43, "total_cents ": 799, "total_formatted ": "$7.99 "},
+    {"country ": "España ", "sales ": 1, "views ": 43, "total_cents ": 799, "total_formatted ": "$7.99 "}
+   ],
+   "permalink ": "nfxzo ",
+   "referrer ": "Direct, email, IM "
+  },
+  {
+   "date_iso ": "2026-11-25 ",
+   "chart_date ": "November 25th ",
+   "chart_month ": "November 2026 ",
+   "sales ": 0,
+   "views ": 13,
+   "no_purchase_views ": 13,
+   "total_cents ": 0,
+   "total_formatted ": "$0.00 ",
+   "by_country ": [],
+   "permalink ": "nfxzo ",
+   "referrer ": "Direct, email, IM "
+  },
+  {
+   "date_iso ": "2026-11-26 ",
+   "chart_date ": "November 26th ",
+   "chart_month ": "November 2026 ",
+   "sales ": 3,
+   "views ": 129,
+   "no_purchase_views ": 126,
+   "total_cents ": 2397,
+   "total_formatted ": "$23.97 ",
+   "by_country ": [
+    {"country ": "Chile ", "sales ": 2, "views ": 86, "total_cents ": 1598, "total_formatted ": "$15.98 "},
+    {"country ": "Colombia ", "sales ": 1, "views ": 43, "total_cents ": 799, "total_formatted ": "$7.99 "}
+   ],
+   "permalink ": "nfxzo ",
+   "referrer ": "Direct, email, IM "
+  },
+  {
+   "date_iso ": "2026-11-27 ",
+   "chart_date ": "November 27th ",
+   "chart_month ": "November 2026 ",
+   "sales ": 0,
+   "views ": 10,
+   "no_purchase_views ": 10,
+   "total_cents ": 0,
+   "total_formatted ": "$0.00 ",
+   "by_country ": [],
+   "permalink ": "nfxzo ",
+   "referrer ": "Direct, email, IM "
+  },
+  {
+   "date_iso ": "2026-11-28 ",
+   "chart_date ": "November 28th ",
+   "chart_month ": "November 2026 ",
+   "sales ": 4,
+   "views ": 172,
+   "no_purchase_views ": 168,
+   "total_cents ": 3196,
+   "total_formatted ": "$31.96 ",
+   "by_country ": [
+    {"country ": "Chile ", "sales ": 2, "views ": 86, "total_cents ": 1598, "total_formatted ": "$15.98 "},
+    {"country ": "México ", "sales ": 1, "views ": 43, "total_cents ": 799, "total_formatted ": "$7.99 "},
+    {"country ": "Perú ", "sales ": 1, "views ": 43, "total_cents ": 799, "total_formatted ": "$7.99 "}
+   ],
+   "permalink ": "nfxzo ",
+   "referrer ": "Direct, email, IM "
+  },
+  {
+   "date_iso ": "2026-11-29 ",
+   "chart_date ": "November 29th ",
+   "chart_month ": "November 2026 ",
+   "sales ": 0,
+   "views ": 11,
+   "no_purchase_views ": 11,
+   "total_cents ": 0,
+   "total_formatted ": "$0.00 ",
+   "by_country ": [],
+   "permalink ": "nfxzo ",
+   "referrer ": "Direct, email, IM "
+  },
+  {
+   "date_iso ": "2026-11-30 ",
+   "chart_date ": "November 30th ",
+   "chart_month ": "November 2026 ",
+   "sales ": 6,
+   "views ": 258,
+   "no_purchase_views ": 252,
+   "total_cents ": 4794,
+   "total_formatted ": "$47.94 ",
+   "by_country ": [
+    {"country ": "Chile ", "sales ": 4, "views ": 172, "total_cents ": 3196, "total_formatted ": "$31.96 "},
+    {"country ": "México ", "sales ": 1, "views ": 43, "total_cents ": 799, "total_formatted ": "$7.99 "},
+    {"country ": "Argentina ", "sales ": 1, "views ": 43, "total_cents ": 799, "total_formatted ": "$7.99 "}
+   ],
+   "permalink ": "nfxzo ",
+   "referrer ": "Direct, email, IM "
+  }
  ]
 }
